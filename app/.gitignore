@@ -1,0 +1,14 @@
+cd C:\Users\91824\finbase-customer-support-assistant
+
+@"
+venv/
+.venv/
+.env
+backend/.env
+backend/backend/
+__pycache__/
+*.pyc
+vector_store/
+backend/vector_store/
+.DS_Store
+"@ | Set-Content -Path .gitignore -Encoding UTF8
